@@ -19,6 +19,7 @@ void main(){
           ),
           backgroundColor: Colors.deepPurple,
           foregroundColor: Colors.white,
+          actions: [],
         ),
         body: AnimeList(),
       ),
